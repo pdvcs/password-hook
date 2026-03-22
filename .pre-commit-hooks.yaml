@@ -1,0 +1,15 @@
+- id: secret-detector
+  name: Secret Detector
+  description: Detects hardcoded secrets using regex + fine-tuned CodeBERT transformer
+  entry: secret-detector
+  language: python
+  types: [text]
+  stages: [pre-commit]
+
+- id: secret-detector-no-ml
+  name: Secret Detector (regex only)
+  description: Detects hardcoded secrets using regex patterns only (no ML dependency)
+  entry: secret-detector --no-ml
+  language: python
+  types: [text]
+  stages: [pre-commit]
